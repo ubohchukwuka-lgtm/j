@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./assets/css/task.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>📝Task Manager</h1>
+        <p>Stay organized and productive</p>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="task-input-selection">
+        <div class="input-group">
+          <input
+            type="text"
+            id="taskInput"
+            class="task-input"
+            placeholder="What need to be done"
+          />
+          <select name="" id="priorityselect" class="priority-select">
+            <option value="low">Low Priority</option>
+            <option value="medium">Medium Priority</option>
+            <option value="high">High Priority</option>
+          </select>
+
+          <button class="add-btn" onclick="">
+            Add task
+          </button>
+
+        </div>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" onclick="">
+            All Tasks
+        </button>
+      
+        <button class="filter-btn" onclick="">
+            Active
+        </button>
+    
+        <button class="filter-btn" onclick="">
+            Comppleted
+        </button>
+    
+        <button class="filter-btn" onclick="">
+            High Priority
+        </button>
+      </div>
+      <div class="task-selection">
+        <div id="taskList">
+
+        </div>
+      </div>
+    </div>
+
+    <script src="./assets/js/task.js"></script>
+  </body>
+</html>
